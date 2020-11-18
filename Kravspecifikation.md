@@ -69,3 +69,25 @@ Liste over aktuatorer
 Det skal være muligt at hente en liste over aktuatorer associeret med en given bygning.
 
 ***
+
+F10
+
+Liste over sensorer
+
+Det skal være muligt, at hente en liste over sensorer associeret med en given bygning.
+
+***
+
+F11
+
+Fjerne aktuator
+
+Det skal være muligt at fjerne en given aktuator fra systemet, hvorved den fjernes fra den bygning som den er associeret med.
+
+***
+
+F12
+
+Hent sensorværdi
+
+Det skal være muligt at hente sensorværdier (temperatur og CO2-niveau)
