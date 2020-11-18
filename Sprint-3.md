@@ -1,0 +1,2 @@
+# Forskelle på klassediagrammerne
+Dette diagram har en abstract "unit" klasse, som både building, sensors og actuators nedarver fra - da alle disse 3 har et navn og et id. Den er vist ikke nødvendig, men gør sandsynligvis implementeringen nemmere. Dette klassediagram har også en individuel metode for at tilføje hver type sensor - det burde dog ikke føre til en funktionel forskel. 
